@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agreee</string>
+
+    <!-- Login / Register -->
+    <string name="login_title">Giriş Yap</string>
+    <string name="register_title">Kayıt Ol</string>
+    <string name="username_hint">Kullanıcı Adı</string>
+    <string name="password_hint">Şifre</string>
+    <string name="password_confirm_hint">Şifre Tekrar</string>
+    <string name="btn_login">Giriş Yap</string>
+    <string name="btn_register">Kayıt Ol</string>
+    <string name="remember_me">Beni Hatırla</string>
+    <string name="no_account">Hesabın yok mu? Kayıt ol</string>
+    <string name="have_account">Hesabın var mı? Giriş yap</string>
+
+    <!-- Main Menu -->
+    <string name="btn_play">OYUNA BAŞLA</string>
+    <string name="btn_scoreboard">SKOR TABLOSU</string>
+    <string name="btn_settings">AYARLAR</string>
+    <string name="btn_logout">ÇIKIŞ</string>
+    <string name="btn_main_menu">Ana Menü</string>
+
+    <!-- Game Common -->
+    <string name="kabul_et">Kabul et</string>
+    <string name="kabul_etme">Kabul etme</string>
+    <string name="btn_back">Geri</string>
+    <string name="btn_save">Kaydet</string>
+    <string name="btn_close">Kapat</string>
+    <string name="btn_retry">Tekrar Dene</string>
+    <string name="game_over">Oyun Bitti!</string>
+    <string name="game_over_msg">Kullanım şartlarını kabul etmediniz!\nEn başa dönüyorsunuz…</string>
+    <string name="congratulations">TEBRİKLER!</string>
+    <string name="congrats_msg">Tüm kullanım şartlarını kabul ettiniz!\nArtık oyunu oynayabilirsiniz… Belki.</string>
+    <string name="time_format">Süre: %1$d saniye</string>
+    <string name="attempts_format">Hata Sayısı: %1$d</string>
+    <string name="level_format">Madde %1$d / 12</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="sound_label">Ses</string>
+    <string name="volume_label">Ses Seviyesi</string>
+    <string name="vibration_label">Titreşim</string>
+    <string name="difficulty_label">Zorluk</string>
+
+    <!-- Difficulty Spinner -->
+    <string-array name="difficulty_levels">
+        <item>Kolay</item>
+        <item>Normal</item>
+        <item>Zor</item>
+    </string-array>
+
+    <!-- Scoreboard Filter Spinner -->
+    <string-array name="score_filters">
+        <item>Tüm Zamanlar</item>
+        <item>Bugün</item>
+        <item>Bu Hafta</item>
+    </string-array>
+
+    <!-- Terms of Service Headers -->
+    <string name="tos_header">Kullanım şartları [Madde %1$d]\'%2$s kabul ediyor musun?</string>
+
+    <!-- Suffixes for header grammar -->
+    <string-array name="tos_suffixes">
+        <item>i</item>
+        <item>yi</item>
+        <item>ü</item>
+        <item>ü</item>
+        <item>i</item>
+        <item>yı</item>
+        <item>yi</item>
+        <item>i</item>
+        <item>u</item>
+        <item>u</item>
+        <item>i</item>
+        <item>yi</item>
+    </string-array>
+
+    <!-- Terms of Service Texts -->
+    <string name="tos_1_title">Genel Kabul Hakkında</string>
+    <string name="tos_1_text">(1) Bu oyunu oynayan herkes, hayatının en az 3 saatini bu ekranda geçireceğini peşinen kabul eder.\n\n(2) "Sadece bir deneme daha" cümlesinin en az 47 kez tekrarlanacağı öngörülmektedir.\n\n(3) Geliştirici, oyuncunun sinir krizini garanti eder.</string>
+
+    <string name="tos_2_title">Geliştiriciye Karşı Anlayış Hakkında</string>
+    <string name="tos_2_text">(1) Kullanıcı, bu oyunu oynarken geliştiricinin çaba ve özverisini içtenlikle takdir etmelidir.\n\n(2) Kullanıcı, geliştiricinin de insan olduğunu anlayarak küçük hataları ve yazım yanlışlarını hoş görmelidir.\n\n(3) "Eğlenceliydi" gibi sıcak geri bildirimler geliştiricinin kalbine bahar güneşi gibi sıcaklık verir.</string>
+
+    <string name="tos_3_title">Sorumluluk Reddi</string>
+    <string name="tos_3_text">(1) Oyun sırasında oluşabilecek sinir krizi, telefon fırlatma, masa yumruklama gibi durumlardan geliştirici sorumlu değildir.\n\n(2) Telefonunuzun duvarla teması sonucu oluşan hasarlar garanti kapsamı dışındadır.\n\n(3) Komşularınızın şikayetlerinden de sorumlu değiliz.</string>
+
+    <string name="tos_4_title">Gizlilik Politikası</string>
+    <string name="tos_4_text">(1) Oyuncu profilinde paylaşılan tüm bilgiler tamamen güvenlidir. Muhtemelen.\n\n(2) Verileriniz sadece galaksimizde saklanmaktadır.\n\n(3) Şifrenizi "1234" koymayın. Ciddi söylüyoruz.</string>
+
+    <string name="tos_5_title">Veri Kullanımı</string>
+    <string name="tos_5_text">(1) Verilerinizi sadece biz kullanacağız. Ve belki kedimiz.\n\n(2) Kullanıcı adınız, skor tablolarında herkesin görebileceği şekilde yer alacaktır.\n\n(3) Utanç verici bir kullanıcı adı seçerseniz bundan tamamen siz sorumlusunuz.</string>
+
+    <string name="tos_6_title">Kişisel Verilerin İşlenmesi</string>
+    <string name="tos_6_text">(1) Kullanıcının girdiği kullanıcı adı, oyun içi sıralama gibi yerlerde açık olarak gösterilecektir.\n\n(2) "Şakaydı" veya "derin bir anlam yok" gibi bahaneler kabul edilmez.\n\n(3) Bu "kişisel verileri silme büyüsünü" aile ya da arkadaşlarınız tarafından görülür.</string>
+
+    <string name="tos_7_title">Değişiklik Hakkı</string>
+    <string name="tos_7_text">(1) Bu şartlar önceden haber verilmeksizin değiştirilebilir.\n\n(2) Geriye dönük olarak da uygulanabilir. Evet, zamanda yolculuk ediyoruz.\n\n(3) Şartların değişip değişmediğini kontrol etmek tamamen kullanıcının sorumluluğundadır.</string>
+
+    <string name="tos_8_title">Fikri Mülkiyet</string>
+    <string name="tos_8_text">(1) Bu oyundaki tüm fikirler, tasarımlar ve buglar geliştiriciye aittir.\n\n(2) Çalmayın, zaten kimse istemez.\n\n(3) İlham almak serbesttir ama kredi vermeyi unutmayın.</string>
+
+    <string name="tos_9_title">Hakların Aitliği</string>
+    <string name="tos_9_text">(1) Bu oyun ve bu oyunu sunan web sitesine ait görseller, videolar, sesler, logolar, metinler, programlar ve geliştiricinin kanı, teri ve gözyaşı dahil olmak üzere tüm içerikler geliştiriciye aittir.</string>
+
+    <string name="tos_10_title">Kullanım Sınırları</string>
+    <string name="tos_10_text">(1) Oyun günde en fazla 47 kez oynanabilir.\n\n(2) 48. denemede telefonunuz kendini formatlayabilir. (Şaka. Belki.)\n\n(3) Her oynanış kendi içinde ayrı bir macera deneyimi sunar.</string>
+
+    <string name="tos_11_title">Destek ve İletişim</string>
+    <string name="tos_11_text">(1) Herhangi bir sorununuz olduğunda geliştiricinin mum ışığında meditasyon yaptığını hayal edin.\n\n(2) Teknik destek yanıt süresi: 1 ile ∞ iş günü arasındadır.\n\n(3) Lütfen sorununuzu güvercin postası ile de iletmekten çekinmeyin.</string>
+
+    <string name="tos_12_title">Son Madde</string>
+    <string name="tos_12_text">(1) Tüm maddeleri okuduğunuzu kabul ediyor musunuz?\n\n(2) Evet, hiç okumadığınızı biliyoruz.\n\n(3) Yine de en alta kadar geldiniz, bu da bir şeydir.</string>
+
+    <!-- Mini-game Instructions -->
+    <string name="instr_slot">Çarkları çevir! Hepsi ✓ gelsin.</string>
+    <string name="instr_button_catch">Zıplayan butonu yakala!</string>
+    <string name="instr_flappy">Engellerin arasından geç!</string>
+    <string name="instr_question_mark">Kabul Et butonunu takip et!</string>
+    <string name="instr_hidden_button">Gizli butonu bul!</string>
+    <string name="instr_wheel">Çarkı Kabul Et dilimine döndür!</string>
+    <string name="instr_popup">Pencereleri kapat ama dikkatli ol!</string>
+    <string name="instr_minesweeper">Mayınlara basmadan Kabul Et\'i bul!</string>
+    <string name="instr_reaction">Yeşile dönünce hemen bas!</string>
+    <string name="instr_checkbox">Maddeleri tikle, tuzağa düşme!</string>
+    <string name="instr_simon">Renk sırasını tekrarla!</string>
+    <string name="instr_final">Son engel parkuru! Başarılar!</string>
+
+    <!-- Popup Trap -->
+    <string name="error_title">Kabul hatası</string>
+    <string name="error_msg">ErrorCode: Kiai Ga Tarinai</string>
+
+    <!-- Slot symbols -->
+    <string name="slot_check">✓</string>
+    <string name="slot_cross">✗</string>
+    <string name="slot_star">⭐</string>
+    <string name="slot_diamond">💎</string>
+    <string name="btn_spin">ÇEVİR</string>
+
+    <!-- Math game -->
+    <string name="btn_send">Gönder</string>
+
+    <!-- Scoreboard -->
+    <string name="scoreboard_title">Skor Tablosu</string>
+    <string name="score_item_format">%1$s  —  %2$d sn  —  %3$s</string>
+    <string name="no_scores">Henüz skor yok</string>
+</resources>

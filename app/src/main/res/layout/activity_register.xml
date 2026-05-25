@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/game_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/dialog_bg">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/title_bar_bg"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/register_title"
+                    android:textColor="@color/text_light"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/quicksand" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <EditText
+                    android:id="@+id/etRegUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="@string/username_hint"
+                    android:background="@drawable/edit_text_bg"
+                    android:padding="12dp"
+                    android:fontFamily="@font/quicksand"
+                    android:textSize="16sp"
+                    android:inputType="text"
+                    android:layout_marginBottom="14dp" />
+
+                <EditText
+                    android:id="@+id/etRegPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="@string/password_hint"
+                    android:background="@drawable/edit_text_bg"
+                    android:padding="12dp"
+                    android:fontFamily="@font/quicksand"
+                    android:textSize="16sp"
+                    android:inputType="textPassword"
+                    android:layout_marginBottom="14dp" />
+
+                <EditText
+                    android:id="@+id/etRegConfirm"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="@string/password_confirm_hint"
+                    android:background="@drawable/edit_text_bg"
+                    android:padding="12dp"
+                    android:fontFamily="@font/quicksand"
+                    android:textSize="16sp"
+                    android:inputType="textPassword"
+                    android:layout_marginBottom="18dp" />
+
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:text="@string/btn_register"
+                    android:background="@drawable/btn_accept_bg"
+                    android:textColor="@color/text_light"
+                    android:fontFamily="@font/quicksand"
+                    android:textStyle="bold"
+                    android:textSize="17sp"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvGoLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/have_account"
+                    android:textColor="@color/title_bar_blue"
+                    android:fontFamily="@font/quicksand"
+                    android:textSize="15sp"
+                    android:layout_gravity="center"
+                    android:padding="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

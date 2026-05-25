@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.AgreeGame">
+
+        <activity android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.RegisterActivity" />
+        <activity android:name=".activities.MainMenuActivity" />
+        <activity android:name=".activities.GameActivity" />
+        <activity android:name=".activities.SettingsActivity" />
+        <activity android:name=".activities.ScoreboardActivity" />
+        <activity android:name=".activities.CongratulationsActivity" />
+        <activity android:name=".activities.LevelProgressActivity" />
+
+        <!-- Mini Games -->
+        <activity android:name=".minigames.SlotMachineActivity" />
+        <activity android:name=".minigames.ButtonCatchActivity" />
+        <activity android:name=".minigames.FlappyAgreeActivity" />
+        <activity android:name=".minigames.QuestionMarkActivity" />
+        <activity android:name=".minigames.HiddenButtonActivity" />
+        <activity android:name=".minigames.WheelSpinActivity" />
+        <activity android:name=".minigames.PopupTrapActivity" />
+        <activity android:name=".minigames.MinesweeperActivity" />
+        <activity android:name=".minigames.ReactionTestActivity" />
+        <activity android:name=".minigames.CheckboxTrapActivity" />
+        <activity android:name=".minigames.SimonSaysActivity" />
+        <activity android:name=".minigames.FinalBossActivity" />
+
+    </application>
+</manifest>

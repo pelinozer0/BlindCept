@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="280dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_bg">
+
+    <!-- Error title bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/title_bar_bg"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:text="⚠️"
+            android:gravity="center"
+            android:layout_marginEnd="6dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="@string/error_title"
+            android:textColor="@color/text_light"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/quicksand" />
+            
+        <TextView
+            android:id="@+id/btnTitleClose"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/close_button_bg"
+            android:text="✕"
+            android:textColor="@color/text_light"
+            android:gravity="center"
+            android:textSize="14sp"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hata oluştu! Lütfen kapatın veya reddedin."
+            android:fontFamily="@font/quicksand"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="18dp" />
+
+        <Button
+            android:id="@+id/btnPopupAction"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="@string/kabul_etme"
+            android:background="@drawable/btn_decline_bg"
+            android:textColor="@color/text_light"
+            android:fontFamily="@font/quicksand"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

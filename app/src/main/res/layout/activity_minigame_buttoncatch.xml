@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/game_bg"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="vertical"
+        android:background="@drawable/dialog_bg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/title_bar_bg"
+            android:padding="10dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/tvHeader"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_light"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/quicksand" />
+            <TextView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:background="@drawable/close_button_bg"
+                android:text="✕"
+                android:textColor="@color/text_light"
+                android:gravity="center"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_margin="10dp"
+            android:background="@drawable/content_area_bg">
+            <TextView
+                android:id="@+id/tvTosText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textColor="@color/text_dark"
+                android:textSize="14sp"
+                android:fontFamily="@font/quicksand" />
+        </ScrollView>
+
+        <!-- Timer -->
+        <SeekBar
+            android:id="@+id/seekTimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp" />
+
+        <!-- Game Area -->
+        <FrameLayout
+            android:id="@+id/gameArea"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_margin="10dp"
+            android:background="@drawable/content_area_bg">
+
+            <!-- Big Decline button in center -->
+            <Button
+                android:id="@+id/btnCatchDecline"
+                android:layout_width="200dp"
+                android:layout_height="80dp"
+                android:layout_gravity="center"
+                android:text="@string/kabul_etme"
+                android:background="@drawable/btn_decline_bg"
+                android:textColor="@color/text_light"
+                android:fontFamily="@font/quicksand"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- Small Accept button (will be moved) -->
+            <Button
+                android:id="@+id/btnCatchAccept"
+                android:layout_width="120dp"
+                android:layout_height="48dp"
+                android:text="@string/kabul_et"
+                android:background="@drawable/btn_accept_bg"
+                android:textColor="@color/text_light"
+                android:fontFamily="@font/quicksand"
+                android:textSize="14sp"
+                android:singleLine="true"
+                android:maxLines="1"
+                android:textStyle="bold"
+                android:gravity="center" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

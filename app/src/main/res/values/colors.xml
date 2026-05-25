@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Windows XP Dialog Style Colors -->
+    <color name="title_bar_blue">#0055E5</color>
+    <color name="title_bar_blue_dark">#003CB3</color>
+    <color name="dialog_bg">#ECE9D8</color>
+    <color name="dialog_border">#0055E5</color>
+    <color name="content_bg">#FFFFFF</color>
+
+    <!-- Retro Button Colors — vivid green/red -->
+    <color name="btn_accept">#4CAF50</color>
+    <color name="btn_accept_pressed">#388E3C</color>
+    <color name="btn_decline">#E53935</color>
+    <color name="btn_decline_pressed">#C62828</color>
+    <color name="btn_neutral">#D4D0C8</color>
+    <color name="btn_neutral_pressed">#B0ACA4</color>
+
+    <!-- Game Colors -->
+    <color name="game_bg">#87CEEB</color>
+    <color name="game_green">#4CAF50</color>
+    <color name="game_red">#F44336</color>
+    <color name="game_yellow">#FFEB3B</color>
+    <color name="game_orange">#FF9800</color>
+
+    <!-- Simon Says Colors -->
+    <color name="simon_red">#FF1744</color>
+    <color name="simon_blue">#2979FF</color>
+    <color name="simon_green">#00E676</color>
+    <color name="simon_yellow">#FFEA00</color>
+    <color name="simon_red_light">#FF8A80</color>
+    <color name="simon_blue_light">#82B1FF</color>
+    <color name="simon_green_light">#B9F6CA</color>
+    <color name="simon_yellow_light">#FFFF8D</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_gray">#666666</color>
+
+    <!-- Close Button -->
+    <color name="close_red">#C42B1C</color>
+
+    <!-- Scoreboard -->
+    <color name="gold">#FFD700</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="bronze">#CD7F32</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

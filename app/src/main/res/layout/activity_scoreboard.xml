@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/game_bg"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="vertical"
+        android:background="@drawable/dialog_bg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/title_bar_bg"
+            android:padding="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/scoreboard_title"
+                android:textColor="@color/text_light"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/quicksand" />
+            <Spinner
+                android:id="@+id/spinnerFilter"
+                android:layout_width="140dp"
+                android:layout_height="36dp"
+                android:background="@drawable/edit_text_bg" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="10dp">
+
+            <ListView
+                android:id="@+id/lvScores"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="@android:color/transparent"
+                android:dividerHeight="4dp" />
+
+            <TextView
+                android:id="@+id/tvEmpty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/no_scores"
+                android:textSize="18sp"
+                android:fontFamily="@font/quicksand"
+                android:textColor="@color/text_gray"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/btnScoreBack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/btn_back"
+            android:background="@drawable/btn_retro_bg"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/quicksand"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_margin="12dp" />
+    </LinearLayout>
+</LinearLayout>
